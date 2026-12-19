@@ -1,0 +1,8 @@
+test_g1_filter (test_rk2.TestQueries.test_g1_filter) ... ok
+test_g2_max_lines (test_rk2.TestQueries.test_g2_max_lines) ... ok
+test_g3_many_to_many (test_rk2.TestQueries.test_g3_many_to_many) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
